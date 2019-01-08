@@ -11,9 +11,13 @@ I also strongly recommend using SublimeText3 as your text editor as its LatexToo
 ### 3. Set Up Github
 
 3.1. Create a git repo with a Tex templated .gitignore file
+
 3.2. Clone to your desktop, 
+
 3.3. copy the template files across, 
+
 3.4. check that the latex file complies without errors
+
 3.5. push to master
 
 ### 4. Set up Overleaf
